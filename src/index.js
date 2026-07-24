@@ -66,7 +66,7 @@ const server = createServer(async (request, response) => {
 });
 
 server.listen(port, () => {
-  console.log(`Code chat is running at http://localhost:${port}`);
+  console.log(`code chat is running at http://localhost:${port}`);
   if (!apiKey) console.warn("Add GOOGLE_API_KEY to .env before sending a message.");
   else console.log(`Using model: ${model}`);
 });
